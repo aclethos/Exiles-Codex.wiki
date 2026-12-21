@@ -10,6 +10,8 @@ Nothing else is needed: no Node, Python, Path of Building or other tools. The in
 
 **Requirements:** 64-bit Windows. Path of Exile 2 for the in-game features (prices, builds and filters work without the game running).
 
+**Size:** the download is about 156 MB and takes about 410 MB once installed. The app uses about 400 MB of memory, and up to about 700 MB for a few minutes after a DPS simulation.
+
 ## Update
 
 Open **Settings** (the gear at the top right) → **Updates** → **Check for updates**. When a new version is out, press **Update**. The app downloads it, installs it and restarts on its own. You never need to download a new installer by hand.

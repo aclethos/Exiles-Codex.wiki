@@ -39,3 +39,5 @@ With TestCharacter's spear, Spear Stab does about 3,262 DPS:
 ![DPS simulator](images/build-dps.png)
 
 The simulated items are kept beside the build and are never written into the game's build file.
+
+Path of Building's engine uses about 300 MB of memory while it runs, so it stops after 3 minutes without a simulation. The next simulation starts it again, which takes a few seconds.

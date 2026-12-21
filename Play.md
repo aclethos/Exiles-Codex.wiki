@@ -13,7 +13,7 @@ If the log isn't found, press **Change** and point it at `Client.txt`.
 
 ## Session
 
-A session starts by itself when you enter a map and ends after 45 minutes without a zone change. It counts maps and time in maps.
+A session starts by itself when you enter a map and ends after 45 minutes without a zone change. It counts maps and time in maps. Record your stacks in [[Wealth|Economy-and-Wealth]] at the start and end to see profit per hour.
 
 ## Over the game
 

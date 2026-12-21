@@ -16,4 +16,8 @@ GGG doesn't let tools read PoE2 stashes, so Wealth counts what you copy:
 
 Only stacks (currency and the like) are counted, not single pieces of gear. The history shows your worth over time and per hour.
 
-![Wealth tab](images/wealth.png)
+### No price popups while recording
+
+Ctrl+C is also the [[price check|Price-Check]] key, so by default every stack you copy opens the price popup. Tick **No price popups while recording** to only record while recording is on; the Holdings list shows what was saved. Once you stop recording, Ctrl+C opens the price popup as usual.
+
+![Wealth tab, recording quietly](images/wealth.png)

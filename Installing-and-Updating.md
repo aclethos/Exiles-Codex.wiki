@@ -20,7 +20,7 @@ Open **Settings** (the gear at the top right) → **Updates** → **Check for up
 
 ## Where your data lives
 
-- Settings, recorded stacks and history: `%APPDATA%\Exiles Codex`
+- Settings, recorded stacks and history: `%APPDATA%\exiles-codex` (0.1.2 moves an older folder there by itself)
 - Builds and filters: the game's own folder, `Documents\My Games\Path of Exile 2` (the `BuildPlanner` folder and your `.filter` files), so the game sees them too.
 - Before any file is overwritten or deleted, the old copy goes to the `backups` folder in the app's data folder.
 

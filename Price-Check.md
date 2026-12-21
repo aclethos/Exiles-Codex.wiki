@@ -9,4 +9,4 @@ Hover an item in game and press **Ctrl+C** (or click the **left stick** on a con
 
 ![Price popup for a waystone](images/price-popup.png)
 
-The app reads what the game puts on the clipboard; it never reads the game's memory. You can edit the waystone warning list on the Play tab.
+The app reads the clipboard once each time you copy in the game, and never reads copies you make in other windows or the game's memory. You can edit the waystone warning list on the Play tab.

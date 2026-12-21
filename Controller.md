@@ -1,0 +1,26 @@
+# Controller
+
+Every screen, editor and window in Exile's Codex works with an **Xbox controller**. Pick up the controller and the app switches to controller mode: a gold ring shows what's selected, and **LB / RB** badges appear on the tabs.
+
+![Controller mode: the gold ring on a build](images/controller.png)
+
+| Button | Does |
+|---|---|
+| **Guide** | Opens and closes Exile's Codex (or brings it to the front) |
+| **Left stick / D-pad** | Moves between buttons and fields |
+| **A** | Selects |
+| **B** | Goes back. Closes our windows before the game's |
+| **X** | Right-clicks |
+| **LB / RB** | Changes tabs |
+| **LT / RT** | Inner tabs, or a page up / down |
+| **Right stick** | Scrolls |
+| **Left stick click** | A free cursor. In game, with no Exile's Codex window in front: price-checks the item you're hovering |
+| **View** | Moves between Exile's Codex's open windows |
+| **Menu** | Opens Settings |
+
+Windows show button hints at the bottom when a controller is in use. In the passive tree, moving to the edge pans the tree.
+
+## Notes
+
+- While Exile's Codex runs, Windows' Game Bar stops opening on the Guide button, and goes back to normal when the app quits. Win+G still opens Game Bar.
+- All of this can be switched off in [[Settings]].

@@ -13,7 +13,7 @@ Press the tree icon beside a build in the [[Builds]] tab, and the tree opens in 
 
 ## Attribute passives
 
-Point at an attribute passive and press **1** for Strength, **2** for Dexterity or **3** for Intelligence. The panel at the top left counts your choices and can set all the unchosen ones at once.
+Point at an attribute passive and press **1** for Strength, **2** for Dexterity or **3** for Intelligence (change these in [Settings → Keybinds](https://github.com/aclethos/Exiles-Codex/wiki/Settings#keybinds)). The panel at the top left counts your choices and can set all the unchosen ones at once.
 
 ## Jewels
 

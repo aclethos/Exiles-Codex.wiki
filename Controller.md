@@ -4,6 +4,8 @@ Every screen, editor and window in Exile's Codex works with an **Xbox controller
 
 ![Controller mode: the gold ring on a build](images/controller.png)
 
+These are the defaults. You can change every button, but not what the sticks do, in [Settings → Keybinds](https://github.com/aclethos/Exiles-Codex/wiki/Settings#keybinds) (from 0.1.8), and the button hints follow.
+
 | Button | Does |
 |---|---|
 | **Guide** | Opens and closes Exile's Codex (or brings it to the front) |

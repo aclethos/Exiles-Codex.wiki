@@ -24,6 +24,27 @@ Every skill with its support gems, the level range it's for, and a summary of th
 
 ![Skills, with the Spirit the build needs](images/build-skills.png)
 
+### Quick skills and Quick gear
+
+Fill a build straight from your character. Open a build and press **Quick skills** or **Quick gear**: Exile's Codex closes and a small window over the game says what to do.
+
+![Quick skills](images/quick-skills.png)
+
+**Quick skills**
+
+1. Point at a skill gem and press **Ctrl+C** (or click the left stick).
+2. Do the same for its support gems, in order.
+3. Copy the next skill gem in your build, and so on, then press **Done** to save.
+
+Your skill gems must be in your inventory to copy their support gems.
+
+- A skill that's already in the build keeps its place and gets the new supports. New skills go at the end.
+- A skill copied right after a meta gem such as Blasphemy goes inside it. A button makes it its own skill instead.
+
+**Quick gear** works the same way: each item goes to its own slot. Copy weapon set I before weapon set II.
+
+Price checks are off until you press Done. The X closes the window without saving. The build as it was is kept in the app's backups.
+
 ### More
 
 - [[Passive tree|Passive-Tree]]: the tree icon beside a build opens it in the tree editor.

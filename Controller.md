@@ -14,7 +14,7 @@ Every screen, editor and window in Exile's Codex works with an **Xbox controller
 | **LB / RB** | Changes tabs |
 | **LT / RT** | Inner tabs, or a page up / down |
 | **Right stick** | Scrolls |
-| **Left stick click** | A free cursor. In game, with no Exile's Codex window in front: price-checks the item you're hovering, or copies it into your build during [[Quick skills or Quick gear|Builds]] |
+| **Left stick click** | A free cursor. In game, with no Exile's Codex window in front: price-checks the item you're hovering, or copies it into your build during [Quick skills or Quick gear](https://github.com/aclethos/Exiles-Codex/wiki/Builds) |
 | **View** | Moves between Exile's Codex's open windows |
 | **Menu** | Opens Settings |
 

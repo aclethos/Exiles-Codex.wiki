@@ -14,6 +14,8 @@ Nothing else is needed: no Node, Python, Path of Building or other tools. The in
 
 ## Update
 
+From 0.1.5, the app looks for a new version when it starts and asks if you want it: **Update now** or **Not now**. Nothing pops up if you're up to date. You can also check by hand:
+
 Open **Settings** (the gear at the top right) → **Updates** → **Check for updates**. When a new version is out, press **Update**. The app downloads it, installs it and restarts on its own. You never need to download a new installer by hand.
 
 ![Settings, with Updates at the top](images/settings.png)

@@ -16,6 +16,10 @@ Each slot has four buttons:
 
 To fill every slot from the gear you're wearing, use [[Quick gear|Builds]].
 
+### Jewels
+
+The Jewels row under the inventory shows a slot for each jewel socket you've allocated on the [[passive tree|Passive-Tree]]. Create, paste or pick a unique as for any other slot. If a unique comes in several versions, you choose yours. A jewel marked **Unused** isn't in a socket yet: click a socket on the tree to put it in.
+
 ## Item creator
 
 Pick a base type from a list grouped like the game's shop: weapons by type, armour by attribute (Str, Str/Dex, Int…).
@@ -34,11 +38,11 @@ Path of Building checks the item as you go. **Item text** shows or takes the ite
 
 Press **Open** in the DPS Simulator section. It runs Path of Building's own calculations in the background, with nothing of Path of Building's window showing. It uses the build's tree and skills plus the gear you set above, or a Path of Building / PoB Redux build you paste.
 
-Set the character level, gem level and quality, and choose the main skill (each one lists its DPS). You get offence (DPS, average hit, attack rate, hit and crit chance), defence (life, energy shield, mana, Spirit, armour, evasion, effective hit pool), resistances and the biggest hits you can take.
+Set the character level, gem level and quality, and choose the main skill (each one lists its DPS). You get offence (DPS, average hit, attack rate, hit and crit chance), defence (life, energy shield, mana, Spirit, armour, evasion, effective hit pool), resistances and the biggest hits you can take. The arrow beside **Effective hit pool** shows it for each damage type: how much of that damage you can take, with resistances, armour, evasion and block counted.
 
 If the main skill has a buff or mark to go with it, tick **Use ...** under it to include that in the numbers. Skills that deal damage over time also show **DOT DPS**, with poison, ignite and bleed under the arrow in the results.
 
-With TestCharacter's spear, Spear Stab does about 3,262 DPS:
+With TestCharacter's spear, Spear Stab does about 5,076 DPS:
 
 ![DPS simulator](images/build-dps.png)
 

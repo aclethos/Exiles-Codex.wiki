@@ -13,12 +13,14 @@ Every screen, editor and window in Exile's Codex works with an **Xbox controller
 | **X** | Right-clicks |
 | **LB / RB** | Changes tabs |
 | **LT / RT** | Inner tabs, or a page up / down |
-| **Right stick** | Scrolls |
+| **Right stick** | Scrolls. On the passive tree, zooms |
+| **Right stick click** | A free cursor |
 | **Left stick click** | A free cursor. In game, with no Exile's Codex window in front: price-checks the item you're hovering, or copies it into your build during [Quick skills or Quick gear](https://github.com/aclethos/Exiles-Codex/wiki/Builds) |
+| **Left stick click**, with a passive tree beside the overlay | Swaps between the two |
 | **View** | Moves between Exile's Codex's open windows |
 | **Menu** | Opens Settings |
 
-Windows show button hints at the bottom when a controller is in use. In the passive tree, moving to the edge pans the tree.
+Windows show button hints at the bottom when a controller is in use. In the passive tree, moving to the edge pans the tree, and **A** on an allocated jewel socket opens its jewels.
 
 ## Notes
 

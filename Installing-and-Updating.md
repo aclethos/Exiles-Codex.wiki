@@ -21,6 +21,7 @@ Open **Settings** (the gear at the top right) → **Updates** → **Check for up
 ## Where your data lives
 
 - Settings, recorded stacks and history: `%APPDATA%\exiles-codex` (0.1.2 moves an older folder there by itself)
+- Crash log: `crash-log.txt` in that same folder. Your Windows user name is left out of it. The `Crashpad` folder beside it can hold small crash dumps; share the log rather than those.
 - Builds and filters: the game's own folder, `Documents\My Games\Path of Exile 2` (the `BuildPlanner` folder and your `.filter` files), so the game sees them too.
 - Before any file is overwritten or deleted, the old copy goes to the `backups` folder in the app's data folder.
 

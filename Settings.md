@@ -11,3 +11,4 @@ Open Settings with the **gear** at the top right (or **Menu** on a controller).
 - **League:** for prices and wealth. The current league is picked on its own.
 - **Game documents folder:** where your builds and filters are (`Documents\My Games\Path of Exile 2`).
 - **Interface sounds:** the game's own UI sounds for opening, closing, tabs and clicks, with an overall volume and per-sound choice.
+- **Crash log:** the last problem the app had, and **Open crash log** to see the full file. It records errors, crashes, and runs that stopped without closing normally. It stays on your PC and is never sent anywhere; if something breaks, you can share the file yourself. (From 0.1.4.)

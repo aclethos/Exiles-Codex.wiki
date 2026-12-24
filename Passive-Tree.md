@@ -15,6 +15,12 @@ Press the tree icon beside a build in the [[Builds]] tab, and the tree opens in 
 
 Point at an attribute passive and press **1** for Strength, **2** for Dexterity or **3** for Intelligence (change these in [Settings → Keybinds](https://github.com/aclethos/Exiles-Codex/wiki/Settings#keybinds)). The panel at the top left counts your choices and can set all the unchosen ones at once.
 
+## Starting from another class
+
+Pathfinder's **Path of the Sorceress** and **Path of the Warrior** let you take passives from that class's starting point, as in game. Allocate one in the ascendancy, then click passives near the Sorceress or Warrior start. You can have one of the two: picking the other replaces it and refunds what was reached through it. The Split Personality jewel opens a start the same way (see Jewels). The [[DPS simulator|Gear-and-DPS-Simulator]] counts all of these.
+
+![A Pathfinder with passives taken from the Sorceress start](images/tree-pathfinder.png)
+
 ## Jewels
 
 1. Make, paste or pick the jewel in the build's [[Gear section|Gear-and-DPS-Simulator]].

@@ -10,6 +10,7 @@
 - [[Price check|Price-Check]]
 - [[Over the game|Over-the-Game]]
 - [[Builds]]
+- [[Skill Preview|Skill-Preview]]
 - [[Passive tree|Passive-Tree]]
 - [[Gear and DPS simulator|Gear-and-DPS-Simulator]]
 - [[Filters]]

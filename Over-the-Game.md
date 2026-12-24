@@ -2,6 +2,8 @@
 
 Small windows drawn over the game. Move them by their title bar; they stay where you put them.
 
+The bigger windows ([[passive tree|Passive-Tree]], [[filter editor|Filters]] and [[Skill Preview|Skill-Preview]]) also sit over the game, without bringing up the Windows taskbar. With **Hide when the game is clicked** on (in [[Settings]]), clicking the game puts them away, and opening the overlay brings them back as you left them. The minimize button does the same. When you switch to another program, they become ordinary windows with a taskbar button.
+
 ## Build guide
 
 Press **Pin over game** on the Play tab. It shows the skills, supports and gear notes of the build you pick, for your current level. Tick lines off as you do them; **Show** brings ticked lines back, struck through. **Lock** lets clicks pass through it to the game (its title bar stays clickable), and **Unlock** catches clicks again.

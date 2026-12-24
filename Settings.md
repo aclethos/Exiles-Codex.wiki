@@ -6,11 +6,11 @@ Open Settings with the **gear** at the top right (or **Menu** on a controller).
 
 - **Updates:** your version, **Check for updates** and **Update**. See [[Installing and updating|Installing-and-Updating]].
 - **Keybinds:** every key and controller button the app uses. See [below](#keybinds). (From 0.1.8.)
-- **Hide when the game is clicked.**
+- **Hide when the game is clicked:** the overlay and its bigger windows go away when you click the game. See [Over the game](https://github.com/aclethos/Exiles-Codex/wiki/Over-the-Game).
 - **Xbox controller** options: Guide button opens Exile's Codex, keep Game Bar off the Guide button, and the button that price-checks in game. See [[Controller]].
 - **League:** for prices and wealth. The current league is picked on its own.
 - **Game documents folder:** where your builds and filters are (`Documents\My Games\Path of Exile 2`).
-- **Interface sounds:** the game's own UI sounds for opening, closing, tabs and clicks, with an overall volume and per-sound choice.
+- **Interface sounds:** the game's own UI sounds for opening, closing, tabs and clicks, with an overall volume and per-sound choice. The filter pages and Skill Preview have their own, from the logbook and gem crafting.
 - **Crash log:** the last problem the app had, and **Open crash log** to see the full file. It records errors, crashes, and runs that stopped without closing normally. It stays on your PC and is never sent anywhere; if something breaks, you can share the file yourself. (From 0.1.4.)
 
 ## Keybinds

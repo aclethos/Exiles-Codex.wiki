@@ -47,5 +47,6 @@ Price checks are off until you press Done. The X closes the window without savin
 
 ### More
 
+- [[Skill Preview|Skill-Preview]]: every skill with its video and tooltip, before you have the gem.
 - [[Passive tree|Passive-Tree]]: the tree icon beside a build opens it in the tree editor.
 - [[Gear and DPS simulator|Gear-and-DPS-Simulator]]: gear notes for the game's planner, plus simulated gear for damage numbers.

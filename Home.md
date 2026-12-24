@@ -14,6 +14,7 @@ Every screenshot in this wiki uses a demo character, **TestCharacter**, a level 
 | [Price check](https://github.com/aclethos/Exiles-Codex/wiki/Price-Check) | Copy an item in game (Ctrl+C) for its poe.ninja price, a trade search, waystone warnings and filter rule |
 | [Over the game](https://github.com/aclethos/Exiles-Codex/wiki/Over-the-Game) | Build guide, campaign bonus tracker and trade whisper cards drawn over the game |
 | [[Builds]] | Build planner, Maxroll and Mobalytics import, skills and Spirit |
+| [Skill Preview](https://github.com/aclethos/Exiles-Codex/wiki/Skill-Preview) | Every skill and spirit gem with its video and tooltip, no gem needed |
 | [Passive tree](https://github.com/aclethos/Exiles-Codex/wiki/Passive-Tree) | Full passive tree editor in its own window |
 | [Gear and DPS simulator](https://github.com/aclethos/Exiles-Codex/wiki/Gear-and-DPS-Simulator) | Inventory-style gear planner, item creator and Path of Building's damage engine |
 | [[Filters]] | Item filter editor with loot preview, sounds, folders and NeverSink downloads |

@@ -12,7 +12,7 @@ Look at any skill without owning its gem: what it does, its numbers and its vide
 
 Pick a skill and its video plays. Click the video to pause it. A small play mark on a card means the skill has a video.
 
-Point at the video and the volume slider appears along the bottom. It goes from 0 to 300%: 100% is the normal loudness, and higher is for videos that are too quiet. Above 100% the loudest moments are held back so they don't crackle. **Sound on / off** beside it mutes the video, and your volume is remembered.
+Point at the video and the volume slider appears along the bottom. It goes from 0 to 300%: 100% is the normal loudness, and higher is for videos that are too quiet. Above 100% the loudest moments are held back so they don't crackle. **Sound on / off** beside it mutes the video, and your volume is remembered. The overlay volume in [[Settings]] applies on top.
 
 The videos play straight from your own Path of Exile 2 folder, so nothing extra is downloaded and the game must be installed on the same PC. Many lasting buffs, such as Herald of Plague, have no video in the game. They show a picture where the game has one, and always the tooltip.
 

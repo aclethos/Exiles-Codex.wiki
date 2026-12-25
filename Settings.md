@@ -10,7 +10,7 @@ Open Settings with the **gear** at the top right (or **Menu** on a controller).
 - **Xbox controller** options: Guide button opens Exile's Codex, keep Game Bar off the Guide button, and the button that price-checks in game. See [[Controller]].
 - **League:** for prices and wealth. The current league is picked on its own.
 - **Game documents folder:** where your builds and filters are (`Documents\My Games\Path of Exile 2`).
-- **Interface sounds:** the game's own UI sounds for opening, closing, tabs and clicks, with an overall volume and per-sound choice. The filter pages and Skill Preview have their own, from the logbook and gem crafting.
+- **Sound:** **Overlay volume** is one volume for everything the overlay plays: interface sounds, [[Skill Preview|Skill-Preview]] videos and filter sounds. The game's own volume doesn't change it. (From 0.2.7.) Below it are the game's UI sounds for opening, closing, tabs and clicks, each with its own choice and volume. The filter pages and Skill Preview have their own, from the logbook and gem crafting.
 - **Crash log:** the last problem the app had, and **Open crash log** to see the full file. It records errors, crashes, and runs that stopped without closing normally. It stays on your PC and is never sent anywhere; if something breaks, you can share the file yourself. (From 0.1.4.)
 
 ## Keybinds

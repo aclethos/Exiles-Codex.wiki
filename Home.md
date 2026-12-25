@@ -17,6 +17,7 @@ Every screenshot in this wiki uses a demo character, **TestCharacter**, a level 
 | [Skill Preview](https://github.com/aclethos/Exiles-Codex/wiki/Skill-Preview) | Every skill and spirit gem with its video and tooltip, no gem needed |
 | [Passive tree](https://github.com/aclethos/Exiles-Codex/wiki/Passive-Tree) | Full passive tree editor in its own window |
 | [Gear and DPS simulator](https://github.com/aclethos/Exiles-Codex/wiki/Gear-and-DPS-Simulator) | Inventory-style gear planner, item creator and Path of Building's damage engine |
+| [[Crafting]] | Odds and cost of the modifiers you want, every modifier's weight, and practice crafting on a copy |
 | [[Filters]] | Item filter editor with loot preview, sounds, folders and NeverSink downloads |
 | [Economy and Wealth](https://github.com/aclethos/Exiles-Codex/wiki/Economy-and-Wealth) | poe.ninja prices, and your wealth from stacks you copy |
 | [War Map](https://github.com/aclethos/Exiles-Codex/wiki/War-Map) | Conquerors of Wraeclast castles and factions |

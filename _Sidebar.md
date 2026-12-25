@@ -13,6 +13,7 @@
 - [[Skill Preview|Skill-Preview]]
 - [[Passive tree|Passive-Tree]]
 - [[Gear and DPS simulator|Gear-and-DPS-Simulator]]
+- [[Crafting]]
 - [[Filters]]
 - [[Economy and Wealth|Economy-and-Wealth]]
 - [[War Map|War-Map]]
